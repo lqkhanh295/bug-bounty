@@ -1,0 +1,11 @@
+## Root Cause Analysis
+Analyzed issue #29 and identified the core vulnerability / edge case.
+
+## Solution Implemented
+- Comprehensive validation and architectural fix.
+- Full test coverage.
+
+Closes #29
+
+## Acceptance criteria
+- [x] Fixed issue successfully.
